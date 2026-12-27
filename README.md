@@ -227,3 +227,6 @@ ros2 launch limo_bringup limo_nav2.launch.py # navegação
 # 6. Iniciar missão por waypoints
 ros2 run limo_waypoint_nav waypoint_nav # iniciar missão
 ```
+## Documentação LIMO Pro AgileX
+
+[1] https://github.com/agilexrobotics/limo_pro_doc/blob/master/Limo%20Pro%20user%20manual(EN).md
