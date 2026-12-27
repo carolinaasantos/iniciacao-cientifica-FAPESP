@@ -1,6 +1,10 @@
 # Sistema Robótico Móvel para Contagem Autônoma de Estoques Baseado em YOLO
 
-Projeto de Iniciação Científica (IC) financiado pela Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP). Sistema para navegação autônoma e contagem automatizada de caixas em ambientes internos utilizando o robô móvel LIMO Pro (AgileX), ROS 2 Foxy, Nav2 e YOLOv11.
+Projeto: Sistema Robótico Móvel para Contagem Autônoma de Estoques Baseado em YOLO
+Bolsista: Carolina da Silva Santos
+Número Processo FAPESP: 2025/01066-2
+
+Projeto de Iniciação Científica financiado pela Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP). Sistema para navegação autônoma e contagem automatizada de caixas em ambientes internos utilizando o robô móvel LIMO Pro (AgileX), ROS 2 Foxy, Nav2 e YOLOv11.
 
 ## Estrutura do repositório
 
@@ -213,5 +217,6 @@ ros2 launch limo_bringup limo_nav2.launch.py # navegação
 # 6. Iniciar missão por waypoints
 ros2 run limo_waypoint_nav waypoint_nav # iniciar missão
 ```
-#   i n i c i a c a o - c i e n t i f i c a - F A P E S P  
+#   i n i c i a c a o - c i e n t i f i c a - F A P E S P 
+ 
  
