@@ -22,6 +22,7 @@ mapping/
 ├── mapa-dc-atualizado.pgm
 ├── mapa-dc-atualizado.png
 ├── mapa-dc-atualizado.yaml
+visao-computacional-YOLO.ipynb
 README.md
 ```
 
@@ -75,7 +76,7 @@ Além dos tópicos, o pacote `limo_waypoint_nav` utiliza a ação `NavigateToPos
 
 ## Modelo de Visão Computacional
 
-O sistema utiliza o modelo **YOLO11s**, da família YOLO, treinado por meio de fine-tuning para a tarefa de detecção de caixas em ambientes de estoque.
+O sistema utiliza o modelo **YOLO11s**, da família YOLO, treinado por meio de fine-tuning para a tarefa de detecção de caixas em ambientes de estoque. O processo de treinamento e avaliação do modelo está contido no arquivo `visao-computacional-YOLO.ipynb`.
 
 O modelo foi adaptado para identificar uma classe principal (`box`), permitindo a detecção e contagem de objetos nas imagens capturadas durante as missões.
 
