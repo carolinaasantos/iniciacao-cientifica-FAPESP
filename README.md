@@ -22,7 +22,7 @@ mapping/
 ├── mapa-dc-atualizado.pgm
 ├── mapa-dc-atualizado.png
 ├── mapa-dc-atualizado.yaml
-visao-computacional-YOLO.ipynb
+computer-vision-YOLO.ipynb
 README.md
 ```
 
