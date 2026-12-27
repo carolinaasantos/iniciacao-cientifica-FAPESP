@@ -19,9 +19,9 @@ carolina_ros2_ws/
 │   ├── limo_image_saver/
 │   └── yolo_processing/
 mapping/
-│   ├── mapa-dc-atualizado.pgm
-│   ├── mapa-dc-atualizado.png
-│   └── mapa-dc-atualizado.yaml
+├── mapa-dc-atualizado.pgm
+├── mapa-dc-atualizado.png
+├── mapa-dc-atualizado.yaml
 README.md
 ```
 
