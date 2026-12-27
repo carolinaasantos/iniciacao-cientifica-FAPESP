@@ -1,0 +1,13 @@
+RESULTADO DA MISSÃO YOLO
+====================
+
+Missão: missao1
+
+Waypoint 1: 10 caixas detectadas
+Waypoint 2: 6 caixas detectadas
+Waypoint 3: 11 caixas detectadas
+Waypoint 4: 5 caixas detectadas
+
+========================
+Total de imagens processadas: 4
+TOTAL DE CAIXAS: 32

@@ -1,0 +1,20 @@
+waypoints:
+  - nome: laris_point2
+    x: 11.358
+    y: -19.033
+    yaw: -1.204
+
+  - nome: coworking_a_point1
+    x: 3.477
+    y: -1.539
+    yaw: 2.773
+
+  - nome: aasgard_point1
+    x: 14.494
+    y: -40.105
+    yaw: 2.849
+
+  - nome: hpcsys_point2
+    x: 25.411
+    y: -48.234
+    yaw: 1.955
