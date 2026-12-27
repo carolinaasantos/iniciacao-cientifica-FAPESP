@@ -1,8 +1,10 @@
 # Sistema Robótico Móvel para Contagem Autônoma de Estoques Baseado em YOLO
 
-Projeto: Sistema Robótico Móvel para Contagem Autônoma de Estoques Baseado em YOLO
-Bolsista: Carolina da Silva Santos
-Número Processo FAPESP: 2025/01066-2
+**Projeto:** Sistema Robótico Móvel para Contagem Autônoma de Estoques Baseado em YOLO
+
+**Bolsista:** Carolina da Silva Santos
+
+**Número Processo FAPESP:** 2025/01066-2
 
 Projeto de Iniciação Científica financiado pela Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP). Sistema para navegação autônoma e contagem automatizada de caixas em ambientes internos utilizando o robô móvel LIMO Pro (AgileX), ROS 2 Foxy, Nav2 e YOLOv11.
 
