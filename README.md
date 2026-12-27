@@ -32,6 +32,9 @@ navegação robótica, visão computacional e gerenciamento
 da missão. A comunicação entre os componentes é realizada
 por meio de tópicos e ações do ROS 2.
 
+<img width="2225" height="938" alt="arquitetura-sistema-cic drawio-_1_" src="https://github.com/user-attachments/assets/2c0f1957-c3c3-432b-8bde-a55c033e445c" />
+
+
 - **Robótica:** Mapeamento do ambiente (arquivos de mapa em `mapping/`), definição dos waypoints e navegação autônoma via Nav2, incluindo chegada e estabilização do robô em cada ponto.
 - **Visão Computacional:** Modelo YOLOv11 treinado a partir de um dataset próprio (`best.pt`) para detectar e contar caixas nas imagens capturadas pelo robô.
 - **Gerenciamento da Missão:** Coordena a execução sequencial da missão a partir dos waypoints configurados em arquivo YAML (`points_mission1.yaml` ou `points_mission2.yaml`). Ao atingir cada ponto, o robô captura a imagem e a encaminha para inferência pelo YOLO. Ao final do percurso, o resumo da contagem é publicado em um tópico ROS 2 (`/yolo_mission_summary`).
@@ -124,6 +127,9 @@ Os principais arquivos gerados são:
 - **Imagens anotadas:** imagens processadas pelo YOLO, contendo as detecções realizadas e suas respectivas caixas delimitadoras.
 - **`results.txt`:** arquivo de registro das contagens realizadas em cada imagem, incluindo o resultado consolidado da missão.
 - **Resumo da missão:** informações sobre a quantidade total de caixas detectadas, disponibilizadas também pelo tópico `/yolo_mission_summary`.
+
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/1d88a86e-d457-4243-b505-fb1713b31ebf" />
+
 
 ## Arquivos ROSbag
 
