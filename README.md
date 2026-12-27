@@ -8,6 +8,7 @@ Projeto de Iniciação Científica financiado pela Fundação de Amparo à Pesqu
 
 ## Estrutura do repositório
 
+```
 carolina_ros2_ws/
 ├── src/
 │   ├── limo_ros2/
@@ -20,6 +21,7 @@ mapping/
 │   ├── mapa-dc-atualizado.png
 │   └── mapa-dc-atualizado.yaml
 README.md
+```
 
 ## Visão Geral do Sistema
 
@@ -217,6 +219,3 @@ ros2 launch limo_bringup limo_nav2.launch.py # navegação
 # 6. Iniciar missão por waypoints
 ros2 run limo_waypoint_nav waypoint_nav # iniciar missão
 ```
-#   i n i c i a c a o - c i e n t i f i c a - F A P E S P 
- 
- 
